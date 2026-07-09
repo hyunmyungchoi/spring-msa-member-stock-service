@@ -1,4 +1,4 @@
-package com.springmsa.memberstockservice.api.service;
+package com.springmsa.memberstockservice.stock.service;
 
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;

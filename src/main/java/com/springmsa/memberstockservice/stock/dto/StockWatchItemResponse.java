@@ -1,4 +1,4 @@
-package com.springmsa.memberstockservice.api.dto;
+package com.springmsa.memberstockservice.stock.dto;
 
 import java.time.Instant;
 

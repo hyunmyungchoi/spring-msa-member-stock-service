@@ -1,6 +1,6 @@
-package com.springmsa.memberstockservice.api.controller;
+package com.springmsa.memberstockservice.stock.controller;
 
-import com.springmsa.memberstockservice.api.service.StockMeService;
+import com.springmsa.memberstockservice.stock.service.StockMeService;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;

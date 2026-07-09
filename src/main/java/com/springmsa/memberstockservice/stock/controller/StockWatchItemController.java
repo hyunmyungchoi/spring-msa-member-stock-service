@@ -1,8 +1,8 @@
-package com.springmsa.memberstockservice.api.controller;
+package com.springmsa.memberstockservice.stock.controller;
 
-import com.springmsa.memberstockservice.api.dto.StockWatchItemRequest;
-import com.springmsa.memberstockservice.api.dto.StockWatchItemResponse;
-import com.springmsa.memberstockservice.api.service.StockWatchItemService;
+import com.springmsa.memberstockservice.stock.dto.StockWatchItemRequest;
+import com.springmsa.memberstockservice.stock.dto.StockWatchItemResponse;
+import com.springmsa.memberstockservice.stock.service.StockWatchItemService;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.DeleteMapping;

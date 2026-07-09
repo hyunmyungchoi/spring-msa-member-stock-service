@@ -1,7 +1,7 @@
-package com.springmsa.memberstockservice.api.service;
+package com.springmsa.memberstockservice.stock.service;
 
-import com.springmsa.memberstockservice.api.dto.StockWatchItemRequest;
-import com.springmsa.memberstockservice.api.dto.StockWatchItemResponse;
+import com.springmsa.memberstockservice.stock.dto.StockWatchItemRequest;
+import com.springmsa.memberstockservice.stock.dto.StockWatchItemResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
