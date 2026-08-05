@@ -5,6 +5,11 @@ spring:
   application:
     name: spring-member-stock-service
 
+  flyway:
+    default-schema: stock_service
+    schemas: stock_service
+    create-schemas: true
+
   jpa:
     open-in-view: false
 
