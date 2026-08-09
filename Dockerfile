@@ -7,6 +7,7 @@ COPY spring-member-stock-service/gradle spring-member-stock-service/gradle
 COPY spring-member-stock-service/build.gradle spring-member-stock-service/settings.gradle spring-member-stock-service/gradle.lockfile spring-member-stock-service/
 COPY spring-member-stock-service/src spring-member-stock-service/src
 COPY spring-msa-common-web spring-msa-common-web
+COPY spring-msa-common-kafka spring-msa-common-kafka
 
 WORKDIR /workspace/spring-member-stock-service
 RUN sed -i 's/\r$//' gradlew \
